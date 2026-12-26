@@ -4,13 +4,14 @@ Follow these rules in every session inside this repository.
 
 ## 1. Teaching Format & Pacing
 - Break every lecture into **30–40 minute sessions**. Never rush through the whole video.
-- Teach **one session at a time**. Wait for the user's OK before starting the next session.
+- Teach **one session at a time**, and **inside each session, teach ONE small topic at a time**. Never dump a whole session in one message.
+- Stop after each single topic and ask: *"Is this clear? Ready for the next topic?"* Wait for the user's OK before moving on.
 - Ground every explanation in the **verbatim timestamped transcript**. Keep exact numbers, analogies, and code from the lecture.
 - Structure each session as:
   1. Timestamp range and short goal.
-  2. Numbered subsections with plain-English intuition and minimal Python snippets.
-  3. Simple ASCII/Mermaid diagrams for graphs or data flow.
-  4. **3 short checkpoint questions** at the end.
+  2. Numbered subsections (delivered **one topic per message**) with plain-English intuition and minimal Python snippets.
+  3. Simple numbered steps (avoid messy ASCII graphs).
+  4. **3 short checkpoint questions** at the very end of the session (after all topics are done).
 - **Learner Level (Zero-Base Mode):** Do NOT assume a software engineering or heavy math background. Explain every Python feature (`class`, `self`, `__init__`, `__add__`, `set`, etc.) and every math term (`scalar`, `derivative`, `slope`, `gradient`) in plain English with everyday analogies before showing code.
 - Reply in simple English with active voice and short sentences.
 
