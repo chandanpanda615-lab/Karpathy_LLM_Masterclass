@@ -25,7 +25,7 @@ Follow these rules in every session inside this repository.
 
 | Session | Time Range | Length | Topics | Status |
 | :--- | :--- | :--- | :--- | :--- |
-| **Session 1** | `00:00:00 – 00:32:10` | ~32 min | `micrograd` overview, derivatives (1 & 3 inputs), core `Value` class, `draw_dot` graph | **Done** |
+| **Session 1** | `00:00:00 – 00:32:10` | ~32 min | `micrograd` overview, derivatives (1 & 3 inputs), core `Value` class, `draw_dot` graph ([notes](micrograd_notes/01_overview_derivatives_value_box.md)) | **Done** |
 | **Session 2** | `00:32:10 – 01:09:02` | ~37 min | Manual backprop #1, Chain Rule intuition, 1 optimization step preview, manual backprop #2 (neuron + `tanh`) | **Next** |
 | **Session 3** | `01:09:02 – 01:43:55` | ~35 min | `_backward` per op, topological sort `.backward()`, multi-use node bug (`+=`), breaking up `tanh`, PyTorch comparison | Pending |
 | **Session 4** | `01:43:55 – 02:25:52` | ~42 min | `Neuron`, `Layer`, `MLP`; dataset + loss; parameters; gradient descent loop; GitHub & PyTorch `tanh` walkthrough | Pending |
@@ -33,5 +33,5 @@ Follow these rules in every session inside this repository.
 ## 4. Persistence Across Fresh VMs
 - Each new remote chat starts on a fresh VM. Never leave progress only in VM scratch files.
 - After completing a session, update the **Status** column in the table above.
-- Save any new session notes or transcripts inside the repository folder.
+- Save session notes only when the user says to save. Name files with the **topics** (not just `session_01.md`), e.g. `micrograd_notes/01_overview_derivatives_value_box.md`, and include the **checkpoint questions & answers**.
 - Commit and push changes to `origin` when the user approves so future sessions keep state.
