@@ -21,6 +21,7 @@ Follow these rules in every session inside this repository.
 
 ## 3. Active Lecture Tracker: `micrograd`
 - **Video:** The spelled-out intro to neural networks and backpropagation: building micrograd (`https://youtu.be/VMj-3S1tku0`, `02:25:52`)
+- **Saved local transcript:** [`micrograd_notes/transcript.md`](micrograd_notes/transcript.md) (19,481 words, 22 chapters; TextPurr copy ends at `02:03:57` — fetch the final ~22 min separately for Session 4)
 - **Transcript fallback source:** `https://www.textpurr.com/transcript/the-spelled-out-intro-to-neural-networks-and-backpropagation-building-micrograd`
 
 | Session | Time Range | Length | Topics | Status |
