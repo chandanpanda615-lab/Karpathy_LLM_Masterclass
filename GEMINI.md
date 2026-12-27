@@ -28,7 +28,7 @@ Follow these rules in every session inside this repository.
 | Session | Time Range | Length | Topics | Status |
 | :--- | :--- | :--- | :--- | :--- |
 | **Session 1** | `00:00:00 – 00:32:10` | ~32 min | `micrograd` overview, derivatives (1 & 3 inputs), core `Value` class, `draw_dot` graph ([notes](micrograd_notes/01_overview_derivatives_value_box.md)) | **Done** |
-| **Session 2** | `00:32:10 – 01:09:02` | ~37 min | Manual backprop #1, Chain Rule intuition, 1 optimization step preview, manual backprop #2 (neuron + `tanh`) ([Part 1 notes](micrograd_notes/02a_multiply_rule_weights_bias_tanh.md)) | **In Progress** (5 topics left: start at Chain Rule & `+` node) |
+| **Session 2** | `00:32:10 – 01:09:02` | ~37 min | Manual backprop #1, Chain Rule intuition, 1 optimization step preview, manual backprop #2 (neuron + `tanh`) ([Part 1](micrograd_notes/02a_multiply_rule_weights_bias_tanh.md), [Part 2](micrograd_notes/02b_chain_rule_opt_step_neuron_backprop.md)) | **Done** |
 | **Session 3** | `01:09:02 – 01:43:55` | ~35 min | `_backward` per op, topological sort `.backward()`, multi-use node bug (`+=`), breaking up `tanh`, PyTorch comparison | Pending |
 | **Session 4** | `01:43:55 – 02:25:52` | ~42 min | `Neuron`, `Layer`, `MLP`; dataset + loss; parameters; gradient descent loop; GitHub & PyTorch `tanh` walkthrough | Pending |
 
